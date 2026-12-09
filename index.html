@@ -44,19 +44,19 @@ footer{border-top:1px solid #ffffff12;padding:25px 0;color:#82738f;font-size:11p
 <div class="actions"><a class="btn primary" href="#join">サーバーに参加する ↗</a><a class="btn secondary" href="#about">サーバーについて</a></div>
 <div class="server-pill"><i class="dot"></i><span id="status">サーバー状態：確認準備中</span></div>
 </div></section>
-<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">ABOUT THE SERVER</div><h2>MUMOXSMPとは</h2><p>みんなで楽しむ、クロスプレイ対応SMP。</p></div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">ABOUT THE SERVER</div><h2>MUMOXSMPとは</h2><p>PC・スマホ・PS5など、みんなで楽しむクロスプレイ対応SMP。</p></div>
 <div class="grid">
-<div class="card"><div class="icon">🌐</div><h3>クロスプレイ</h3><p>Java版と統合版のプレイヤーが一緒に遊べるサーバーを目指しています。</p></div>
+<div class="card"><div class="icon">🌐</div><h3>クロスプレイ</h3><p>PCのJava版と、Windows・スマホ・PS5などの統合版から参加できます。</p></div>
 <div class="card"><div class="icon">⚔️</div><h3>自由なサバイバル</h3><p>冒険・建築・PvPなど、自分のスタイルでサーバーを楽しもう。</p></div>
 <div class="card"><div class="icon">💎</div><h3>独自の経済</h3><p>MoneyやShardなど、サーバー独自の要素を楽しもう。</p></div>
 </div></div></section>
 <section id="join"><div class="wrap"><div class="section-head"><div class="kicker">HOW TO JOIN</div><h2>サーバー参加方法</h2><p>下のアドレスをコピーしてMinecraftに追加。</p></div>
 <div class="joinbox"><div class="small">サーバーアドレス / JAVA EDITION</div><div class="iprow"><code id="javaip">mumoxsmp.aternos.me</code><button class="copy" onclick="copyText('javaip',this)">コピー</button></div>
-<div class="versions"><span class="tag">JAVA EDITION</span><span class="tag">BEDROCK EDITION</span><span class="tag">GEYSER</span></div>
-<div class="small">統合版はサーバーアドレスとポート番号が必要です。現在のポート番号を確認して、下の設定に入力してください。</div>
+<div class="versions"><span class="tag">JAVA EDITION</span><span class="tag">BEDROCK EDITION</span><span class="tag">GEYSER</span><span class="tag">PC対応</span></div>
+<div class="small">統合版（Bedrock Edition）は、サーバーアドレスとポート番号を入力してください。</div>
 <div class="iprow"><code id="bedrockip">mumoxsmp.aternos.me</code><button class="copy" onclick="copyText('bedrockip',this)">コピー</button></div>
 <div class="iprow"><code id="port">ポート番号：未設定</code><button class="copy" onclick="copyText('port',this)">コピー</button></div>
-<p class="small">※ Aternosのサーバーが起動しているときに参加できます。統合版の接続先・ポートはAternosの表示内容に合わせてください。</p>
+<p class="small">※ Aternosのサーバーが起動しているときに参加できます。Java版は通常ポートの入力不要、統合版はポート番号 19132 を入力してください。</p>
 </div></div></section>
 <section id="ranking"><div class="wrap"><div class="section-head"><div class="kicker">LIVE SERVER DATA</div><h2>SERVER STATUS</h2><p>サーバー情報・ランキング</p></div>
 <div class="stats"><div class="stat"><strong id="players">--</strong><span>ONLINE PLAYERS</span></div><div class="stat"><strong>JAVA + BE</strong><span>CROSS PLAY</span></div><div class="stat"><strong>SOON</strong><span>RANKING</span></div></div>
@@ -65,15 +65,15 @@ footer{border-top:1px solid #ffffff12;padding:25px 0;color:#82738f;font-size:11p
 <section id="news"><div class="wrap"><div class="section-head"><div class="kicker">LATEST UPDATES</div><h2>お知らせ</h2><p>MUMOXSMPからのお知らせ</p></div>
 <div class="card notice"><div class="date">UPDATE</div><div><h3>公式サイト公開準備中</h3><p>サイトの情報は順次更新します。参加方法や最新情報を確認してください。</p></div></div>
 </div></section>
-<section id="discord"><div class="wrap"><div class="discord"><h2>JOIN OUR COMMUNITY</h2><p>Discordで最新情報をチェックしよう。</p><a class="btn primary" id="discordBtn" href="#discord">Discord 招待リンク設定待ち</a></div></div></section>
+<section id="discord"><div class="wrap"><div class="discord"><h2>JOIN OUR COMMUNITY</h2><p>Discordで最新情報をチェックしよう。</p><a class="btn primary" id="discordBtn" href="#discord">Discordに参加する ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> MUMOXSMP. All rights reserved.</span><span>Not affiliated with Mojang or Microsoft.</span></div></footer>
 <script>
 const CONFIG = {
   javaAddress: "mumoxsmp.aternos.me",
   bedrockAddress: "mumoxsmp.aternos.me",
-  bedrockPort: "未設定",
-  discordInvite: "",
+  bedrockPort: "19132",
+  discordInvite: "https://discord.gg/F7bcdCksR",
   // ライブ人数・ランキングはサーバーAPI連携後に表示できます。
 };
 document.getElementById("javaip").textContent=CONFIG.javaAddress;
